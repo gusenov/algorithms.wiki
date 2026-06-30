@@ -19,6 +19,7 @@
 - Математическая составляющая / [Теория сложности](https://book.etudes.ru/articles/complexity/)
 - WIRED / [For Algorithms, Memory Is a Far More Powerful Resource Than Time](https://www.wired.com/story/for-algorithms-a-little-memory-outweighs-a-lot-of-time/)
 - DEV Community / [Must Know Algorithms](https://dev.to/nozibul_islam_113b1d5334f/must-know-algorithms-3735)
+- [visualization of Bidirectional Dijkstra's Algorithm](https://www.linkedin.com/feed/update/urn:li:groupPost:121615-7477446652975546368/)
 
 # Big O
 
