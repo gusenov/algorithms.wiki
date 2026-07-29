@@ -128,3 +128,7 @@
 # AI
 
 - SecurityLab.ru / [146 раз быстрее за 10 долларов: ИИ теперь оптимизирует алгоритмы лучше человека](https://www.securitylab.ru/news/565106.php)
+
+# LOLZ
+
+- [hardest DSA problem ever](https://www.linkedin.com/feed/update/urn:li:groupPost:2066905-7488220571361775616/)
